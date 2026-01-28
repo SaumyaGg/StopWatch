@@ -1,0 +1,76 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #f0f0f0;
+}
+  
+h1{
+    font-size: 3em;
+}
+
+.container {
+    text-align: center;
+    background-color: #fff;
+    padding: 80px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+  
+.label {
+    font-size: 4em;
+    margin-bottom: 20px;
+    display: block;
+}
+  
+  .date-picker {
+    margin-bottom: 20px;
+    font-size: 1.3em;
+    font-family: 'Times New Roman', Times, serif;
+}
+  
+.buttons button {
+    margin: 5px;
+    padding: 10px 20px;
+    font-size: 1.5em;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    font-family: 'Times New Roman', Times, serif;
+}
+  
+#startBtn {
+    background-color: #4CAF50;
+    color: white;
+}
+  
+#startBtn:hover {
+    background-color: #247827;
+    color: white;
+}
+
+#stopBtn {
+    background-color: #f44336;
+    color: white;
+}
+  
+#stopBtn:hover {
+    background-color: #c23f36;
+    color: white;
+}
+
+#resetBtn {
+    /* background-color: #008CBA; */
+    color: white;
+    background-color: #eac319;
+}
+
+#resetBtn:hover {
+    /* background-color: #026080; */
+    color: white;
+    background-color: #c09e07;
+}
+  
